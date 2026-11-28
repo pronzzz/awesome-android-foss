@@ -330,6 +330,13 @@
   description: Highly customisable interval timer for workouts, cooking and studying.
   added: 2026-02-15
 
+- name: MAL+
+  repo: idarkalex/MALPlus
+  category: reading
+  description: Track anime and manga on MyAnimeList with native AnimeThemes OP/ED streaming, offline seed cache, and no ads.
+  homepage: https://malplus.vercel.app
+  added: 2026-11-28
+
 - name: Openreads
   repo: mateusz-bak/openreads
   category: reading
