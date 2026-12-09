@@ -664,3 +664,11 @@
   category: games
   description: A suite of 300+ minimalist puzzle games.
   added: 2026-06-28
+
+- name: AndCode
+  repo: yuga-hashimoto/and-code
+  category: development
+  description: Native Android GUI for running AI coding agents (OpenCode, Claude Code, Codex, Antigravity) locally on-device via PRoot or remotely over LAN/Tailscale.
+  homepage: https://yuga-hashimoto.github.io/and-code/
+  fdroid: com.yugahashimoto.andcode
+  added: 2026-12-09
