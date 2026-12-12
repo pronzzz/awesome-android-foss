@@ -664,3 +664,10 @@
   category: games
   description: A suite of 300+ minimalist puzzle games.
   added: 2026-06-28
+
+- name: yoio
+  repo: bitchballout/yoio-bot
+  category: communication
+  description: "Brazilian rule-based chatbot with no AI: learns from conversation, builds replies with a Markov engine and searches public sources."
+  homepage: https://yoio.is-a.software
+  added: 2026-12-12
