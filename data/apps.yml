@@ -664,3 +664,9 @@
   category: games
   description: A suite of 300+ minimalist puzzle games.
   added: 2026-06-28
+
+- name: NoraAI TextCam
+  repo: Shroud15/NoraAI-TextCam
+  category: ai
+  description: No-root Android client for Nuance Labs (Emma & Nora AI) with a WebRTC virtual text/media camera and offline silent TTS mic.
+  homepage: https://shroud15.github.io/NoraAI-TextCam/
