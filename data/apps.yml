@@ -664,3 +664,10 @@
   category: games
   description: A suite of 300+ minimalist puzzle games.
   added: 2026-06-28
+
+- name: TunXBox
+  repo: LeonidYasin/TunXBox
+  category: privacy
+  description: Connect to self-hosted sing-box VPN and proxy servers on Android TV and phones with ByeDPI TCP compatibility and LAN diagnostics.
+  homepage: https://leonidyasin.github.io/TunXBox/en/
+  added: 2026-12-15
