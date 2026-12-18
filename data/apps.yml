@@ -664,3 +664,16 @@
   category: games
   description: A suite of 300+ minimalist puzzle games.
   added: 2026-06-28
+
+- name: Mohnish Island
+  repo: mohnish-ydv/mohnish-island
+  category: launchers
+  description: Dynamic Island-style live activity pill for music, charging with live watts, calls, timers and navigation.
+  license: MIT
+  added: 2026-12-19
+
+
+
+
+
+
