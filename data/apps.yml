@@ -664,3 +664,10 @@
   category: games
   description: A suite of 300+ minimalist puzzle games.
   added: 2026-06-28
+
+- name: URnetwork
+  repo: urnetwork/android
+  category: privacy
+  description: Decentralized VPN whose traffic exits through members' devices.
+  homepage: https://ur.io
+  fdroid: com.bringyour.network
