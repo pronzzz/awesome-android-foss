@@ -664,3 +664,10 @@
   category: games
   description: A suite of 300+ minimalist puzzle games.
   added: 2026-06-28
+
+- name: Nova VPN
+  repo: saltbox-studio/nova-vpn
+  category: privacy
+  description: OpenVPN client for Android with a one-tap connect dial, server picker, and no account or signup.
+  homepage: https://saltbox-studio.github.io/nova-vpn
+  added: 2026-12-24
