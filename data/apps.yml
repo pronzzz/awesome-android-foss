@@ -652,6 +652,8 @@
   description: Self-custody Bitcoin wallet.
   added: 2026-08-02
 
+- {name: Flick Wallet, repo: xianwen/flickwallet, category: finance, description: "Self-custody Android wallet for Bitcoin, Ethereum, TRON and Solana."}
+
 - name: Lexica
   repo: lexica/lexica
   category: games
