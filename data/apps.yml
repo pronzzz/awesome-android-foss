@@ -664,3 +664,11 @@
   category: games
   description: A suite of 300+ minimalist puzzle games.
   added: 2026-06-28
+
+
+- name: Mohnish Island
+  repo: mohnish-ydv/mohnish-island
+  category: launchers
+  description: Dynamic island overlay for Android with notifications, media controls, timers and quick tools, with no internet permission.
+  license: MIT
+  added: 2026-12-29
