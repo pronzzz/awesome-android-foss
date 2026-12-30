@@ -91,6 +91,7 @@ Every app on this list is open source and ships a real Android build. A monthly 
 | <img src="assets/icons/nextcloud--talk-android.png" width="48" height="48" alt="Nextcloud Talk icon"> | **[Nextcloud Talk](https://github.com/nextcloud/talk-android)**<br><sub>⭐ 750</sub> | Chat plus video and audio calls through your Nextcloud server. | <a href="https://f-droid.org/packages/com.nextcloud.talk2/"><img src="https://img.shields.io/badge/F--Droid-1976D2?style=flat-square&logo=fdroid&logoColor=white" alt="F-Droid"></a> |
 
 <div align="right"><a href="#contents">⬆ Back to contents</a></div>
+- [Alook](https://alook.ai/slack-alternative) - Open-source (Apache-2.0) multiplayer AI team chat for Android, desktop & web with unlimited members, free external client rooms, and remote control of local coding agents ([GitHub](https://github.com/alookai/alook)).
 
 ## 🌐 Browsers & Internet
 
